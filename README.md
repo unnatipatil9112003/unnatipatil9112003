@@ -25,7 +25,7 @@ Full-stack alumni management platform serving 10,000+ users.
 ### 🏥 [Ayushman Arogya Mandir](https://github.com/unnatipatil9112003/ayushman-arogya-mandir)
 It's a web application where government healthcare workers can digitally manage village-wise family and health data, replacing paper records with one centralized, easy-to-update system.
 
-- Tech: [e.g. React.js, Django, MySQL]
+-  Tech : React.js , PHP , MySQL
 -  Easy health survay
 -  Clear dashboard
 
