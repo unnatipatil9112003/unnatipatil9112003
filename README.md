@@ -19,6 +19,7 @@
 
 ### 🏫 [AlumniHub](https://github.com/unnatipatil9112003/AlumniHub)
 Full-stack alumni management platform serving 10,000+ users.
+
 - Tech: React.js, MySQL
 - Alumni connection
 
