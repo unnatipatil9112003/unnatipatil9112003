@@ -17,17 +17,19 @@
 
 ## 🧩 Projects
 
-### 🏫 [AlumniHub](https://github.com/unnatipatil9112003/AlumniHub)
-Full-stack alumni management platform serving 10,000+ users.
+### 🧠 [AI Job Application Copilot](https://github.com/unnatipatil9112003/job-application-copilot)
+Full-stack job search assistant that matches your resume to a job description, tailors your application with AI, and tracks every application on a Kanban board.
 
-- Tech: React.js, MySQL
-- Alumni connection
+- Tech: React.js, Django REST Framework, Gemini API, JWT, SQLite/PostgreSQL
+- Resume upload with explainable match score
+- AI cover letters, bullet suggestions and interview prep
+- Drag-and-drop tracker with analytics dashboard
 
 ### 🏥 [Ayushman Arogya Mandir](https://github.com/unnatipatil9112003/ayushman-arogya-mandir)
 It's a web application where government healthcare workers can digitally manage village-wise family and health data, replacing paper records with one centralized, easy-to-update system.
 
--  Tech : React.js , PHP , MySQL
--  Easy health survay
+-  Tech: React.js , PHP , MySQL
+-  Easy health survey
 -  Clear dashboard
 
 ## 🛠️ Languages and Tools
